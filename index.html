@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shri Ram Mishthan Bhandar | Authentic Sweets in Renukoot</title>
+    <meta name="description" content="Welcome to Shri Ram Mishthan Bhandar, Renukoot's favorite destination for pure, traditional Indian sweets, crispy samosas, and dairy products.">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Yatra+One&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">श्री राम मिष्ठान भण्डार</a>
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About Us</a>
+                <a href="#menu">Our Sweets</a>
+                <a href="#contact">Visit Us</a>
+            </nav>
+            <a href="tel:05446256173" class="cta-button"><i class="fas fa-phone-alt"></i> Call Now</a>
+            <div class="mobile-menu-btn"><i class="fas fa-bars"></i></div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content container">
+            <div class="hero-text-box">
+                <span class="badge">Est. Since Decades</span>
+                <h1 class="hero-title">A Taste of Tradition & Purity</h1>
+                <p class="hero-subtitle">Renukoot's most beloved destination for authentic Indian sweets, our signature crispy samosas, and pure dairy products.</p>
+                <div class="hero-actions">
+                    <a href="#menu" class="btn btn-primary">Explore Menu</a>
+                    <a href="#contact" class="btn btn-secondary">Find Us (NH-75)</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat"><i class="fas fa-star"></i> 4.3/5 Top Rated</div>
+                    <div class="stat"><i class="fas fa-leaf"></i> 100% Pure Ghee</div>
+                </div>
+            </div>
+            <div class="hero-image-box">
+                <div class="image-wrapper">
+                    <img src="images/hero.png" alt="Display of fresh Indian sweets">
+                </div>
+                <!-- Decorative Elements -->
+                <div class="deco deco-1"></div>
+                <div class="deco deco-2"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Our Story</h2>
+                <div class="divider"></div>
+                <p class="section-desc">Serving sweetness to the heart of Renukoot.</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-image">
+                    <div class="image-wrapper">
+                        <img id="interiorImg" src="images/interior.png" alt="Inside Shri Ram Mishthan Bhandar">
+                    </div>
+                </div>
+                <div class="about-content">
+                    <h3>Preserving Authenticity, Serving Quality.</h3>
+                    <p>Located prominently along NH-75 in Murdhava, adjacent to the serene <strong>Radha Krishna Mandir</strong>, Shri Ram Mishthan Bhandar has been an integral part of Renukoot's daily life and celebrations.</p>
+                    <p>We believe in the magic of pure ingredients. From our daily fresh milk to pure desi ghee and premium nuts, we craft every mithai to ensure it speaks the language of love and tradition. Our community trusts us for uncompromised quality.</p>
+                    <div class="features">
+                        <div class="feature-item">
+                            <div class="feature-icon"><i class="fas fa-medal"></i></div>
+                            <div>
+                                <h4>Premium Quality</h4>
+                                <p>Crafted by expert halwais using generation-old recipes.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon"><i class="fas fa-hands-wash"></i></div>
+                            <div>
+                                <h4>100% Hygenic</h4>
+                                <p>Strict adherence to cleanliness and sanitation.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu section bg-subtle">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Our Specialities</h2>
+                <div class="divider"></div>
+                <p class="section-desc">Handcrafted fresh every morning.</p>
+            </div>
+            
+            <div class="menu-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="sweets">Mithai (Sweets)</button>
+                <button class="filter-btn" data-filter="snacks">Namkeen & Snacks</button>
+            </div>
+
+            <div class="menu-grid">
+                <!-- Card 1 -->
+                <div class="menu-card" data-category="snacks">
+                    <div class="menu-badge hot">Best Seller</div>
+                    <div class="card-img-wrapper">
+                        <img id="samosaImg" src="images/samosa.png" alt="Crispy Samosa">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Crispy Samosa</h3>
+                        <p>Renukoot's favorite! Flaky, crispy pastry filled with our secret spicy potato mix. Served hot.</p>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="menu-card" data-category="sweets">
+                    <div class="menu-badge pure">Pure Ghee</div>
+                    <div class="card-img-wrapper">
+                        <img id="ladooImg" src="images/ladoo.png" alt="Motichoor Ladoo">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Motichoor Ladoo</h3>
+                        <p>Soft, melt-in-your-mouth pearls of sweetness crafted with pure desi ghee and garnished with melon seeds.</p>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="menu-card" data-category="sweets">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1634509762145-c1fcdafbcc05?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Rasgulla">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Spongy Rasgulla</h3>
+                        <p>Authentic, soft chenna balls soaked in light, fragrant sugar syrup. A delightful treat.</p>
+                    </div>
+                </div>
+                <!-- Card 4 -->
+                <div class="menu-card" data-category="sweets">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1589114471249-1663f73801ce?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Gulab Jamun">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Gulab Jamun</h3>
+                        <p>Warm, rich, and deeply flavored dumplings soaked in a rose-scented syrup.</p>
+                    </div>
+                </div>
+                 <!-- Card 5 -->
+                 <div class="menu-card" data-category="sweets">
+                    <div class="menu-badge pure">Fresh Milk</div>
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1559526323-cb2f2fe2591b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Barfi">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Premium Kaju Katli</h3>
+                        <p>Thin, diamond-shaped slices of cashew goodness adorned with edible silver leaf.</p>
+                    </div>
+                </div>
+                <!-- Card 6 -->
+                <div class="menu-card" data-category="snacks">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Jalebi">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Crispy Jalebi</h3>
+                        <p>Piping hot, spiral-shaped sweets perfect for breakfast or evening snacks.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Footer -->
+    <footer id="contact" class="footer">
+        <div class="container footer-content">
+            <div class="footer-info">
+                <a href="#" class="logo footer-logo">श्री राम मिष्ठान भण्डार</a>
+                <p class="footer-desc">Your trusted destination for purity and taste in Renukoot. Delivering celebrations in a box since decades.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Visit Us</h4>
+                <ul class="contact-list">
+                    <li><i class="fas fa-map-marker-alt"></i> NH-75, Kharpathar, Murdhava, <br>Renukoot, Sonbhadra, UP 231217<br><small>(Opp. Radha Krishna Mandir)</small></li>
+                    <li><i class="fas fa-envelope"></i> info@shriram-misthan.com</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Opening Hours</h4>
+                <ul class="hours-list">
+                    <li><span>Monday - Sunday</span> <span>7:00 AM - 10:30 PM</span></li>
+                    <div class="open-badge">We are Open 7 Days a week!</div>
+                </ul>
+                <a href="tel:05446256173" class="btn btn-primary btn-block" style="margin-top: 20px;">
+                    <i class="fas fa-phone-alt"></i> 05446-256-173
+                </a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container text-center">
+                <p>&copy; 2026 Shri Ram Mishthan Bhandar, Renukoot. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
